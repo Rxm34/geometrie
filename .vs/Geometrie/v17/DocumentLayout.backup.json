@@ -1,0 +1,400 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rborde1\\Documents\\Geometrie\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\classerectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\classerectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|c:\\users\\rborde1\\documents\\geometrie\\geometrie\\resultatpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\resultatpage.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\resultatpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\resultatpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\carreexampage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\carreexampage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\rectangleexampage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\rectangleexampage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\recapitulatifpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\recapitulatifpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\carrepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\carrepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\rectangleexampage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\rectangleexampage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\trianglepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\trianglepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\carreexampage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\carreexampage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\triangleexampage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\triangleexampage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\cercleexampage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\cercleexampage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\triangleexampage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\triangleexampage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\trianglepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\trianglepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\rectanglepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\rectanglepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\cerclepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\cerclepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\accueilpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\accueilpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\accueilpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\accueilpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\recapitulatifpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\recapitulatifpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\rectanglepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\rectanglepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\cerclepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\cerclepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|C:\\Users\\rborde1\\Documents\\Geometrie\\geometrie\\carrepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{471A12BC-E110-4C6B-8A7B-68F42D99FC18}|Geometrie\\Geometrie.csproj|solutionrelative:geometrie\\carrepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ResultatPage.xaml",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\ResultatPage.xaml",
+              "RelativeDocumentMoniker": "Geometrie\\ResultatPage.xaml",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\ResultatPage.xaml",
+              "RelativeToolTip": "Geometrie\\ResultatPage.xaml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-14T09:14:19.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClasseRectangle.cs",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\ClasseRectangle.cs",
+              "RelativeDocumentMoniker": "Geometrie\\ClasseRectangle.cs",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\ClasseRectangle.cs",
+              "RelativeToolTip": "Geometrie\\ClasseRectangle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-14T06:43:38.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "RecapitulatifPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\RecapitulatifPage.xaml.cs",
+              "RelativeDocumentMoniker": "Geometrie\\RecapitulatifPage.xaml.cs",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\RecapitulatifPage.xaml.cs",
+              "RelativeToolTip": "Geometrie\\RecapitulatifPage.xaml.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAgwAAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-05T20:20:47.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CercleExamPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CercleExamPage.xaml.cs",
+              "RelativeDocumentMoniker": "Geometrie\\CercleExamPage.xaml.cs",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CercleExamPage.xaml.cs",
+              "RelativeToolTip": "Geometrie\\CercleExamPage.xaml.cs",
+              "ViewState": "AgIAAFoAAAAAAAAAAAAgwG0AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T20:49:49.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AccueilPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\AccueilPage.xaml.cs",
+              "RelativeDocumentMoniker": "Geometrie\\AccueilPage.xaml.cs",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\AccueilPage.xaml.cs",
+              "RelativeToolTip": "Geometrie\\AccueilPage.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA4wCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-02T15:52:11.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RectangleExamPage.xaml",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\RectangleExamPage.xaml",
+              "RelativeDocumentMoniker": "Geometrie\\RectangleExamPage.xaml",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\RectangleExamPage.xaml",
+              "RelativeToolTip": "Geometrie\\RectangleExamPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-03T20:51:38.411Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CarreExamPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CarreExamPage.xaml.cs",
+              "RelativeDocumentMoniker": "Geometrie\\CarreExamPage.xaml.cs",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CarreExamPage.xaml.cs",
+              "RelativeToolTip": "Geometrie\\CarreExamPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T20:56:31.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ResultatPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\ResultatPage.xaml.cs",
+              "RelativeDocumentMoniker": "Geometrie\\ResultatPage.xaml.cs",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\ResultatPage.xaml.cs",
+              "RelativeToolTip": "Geometrie\\ResultatPage.xaml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwBQAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-04T11:05:27.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RectangleExamPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\RectangleExamPage.xaml.cs",
+              "RelativeDocumentMoniker": "Geometrie\\RectangleExamPage.xaml.cs",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\RectangleExamPage.xaml.cs",
+              "RelativeToolTip": "Geometrie\\RectangleExamPage.xaml.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAADwv38AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T20:52:59.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CarreExamPage.xaml",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CarreExamPage.xaml",
+              "RelativeDocumentMoniker": "Geometrie\\CarreExamPage.xaml",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CarreExamPage.xaml",
+              "RelativeToolTip": "Geometrie\\CarreExamPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-03T20:55:33.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RecapitulatifPage.xaml",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\RecapitulatifPage.xaml",
+              "RelativeDocumentMoniker": "Geometrie\\RecapitulatifPage.xaml",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\RecapitulatifPage.xaml",
+              "RelativeToolTip": "Geometrie\\RecapitulatifPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-05T20:18:13.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TriangleExamPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\TriangleExamPage.xaml.cs",
+              "RelativeDocumentMoniker": "Geometrie\\TriangleExamPage.xaml.cs",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\TriangleExamPage.xaml.cs",
+              "RelativeToolTip": "Geometrie\\TriangleExamPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-03T20:43:13.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TriangleExamPage.xaml",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\TriangleExamPage.xaml",
+              "RelativeDocumentMoniker": "Geometrie\\TriangleExamPage.xaml",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\TriangleExamPage.xaml",
+              "RelativeToolTip": "Geometrie\\TriangleExamPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-03T20:41:28.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Geometrie\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\MainWindow.xaml",
+              "RelativeToolTip": "Geometrie\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-02T20:07:54.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TrianglePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\TrianglePage.xaml.cs",
+              "RelativeDocumentMoniker": "Geometrie\\TrianglePage.xaml.cs",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\TrianglePage.xaml.cs",
+              "RelativeToolTip": "Geometrie\\TrianglePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T07:15:50.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TrianglePage.xaml",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\TrianglePage.xaml",
+              "RelativeDocumentMoniker": "Geometrie\\TrianglePage.xaml",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\TrianglePage.xaml",
+              "RelativeToolTip": "Geometrie\\TrianglePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T07:15:46.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CarrePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CarrePage.xaml.cs",
+              "RelativeDocumentMoniker": "Geometrie\\CarrePage.xaml.cs",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CarrePage.xaml.cs",
+              "RelativeToolTip": "Geometrie\\CarrePage.xaml.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAwFYAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-10T15:27:37.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AccueilPage.xaml",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\AccueilPage.xaml",
+              "RelativeDocumentMoniker": "Geometrie\\AccueilPage.xaml",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\AccueilPage.xaml",
+              "RelativeToolTip": "Geometrie\\AccueilPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-02T15:44:45.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Geometrie\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Geometrie\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAOkAAAAAAAAAAAAkwAcBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-03T14:05:03.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CerclePage.xaml",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CerclePage.xaml",
+              "RelativeDocumentMoniker": "Geometrie\\CerclePage.xaml",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CerclePage.xaml",
+              "RelativeToolTip": "Geometrie\\CerclePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T07:59:55.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CarrePage.xaml",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CarrePage.xaml",
+              "RelativeDocumentMoniker": "Geometrie\\CarrePage.xaml",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CarrePage.xaml",
+              "RelativeToolTip": "Geometrie\\CarrePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-10T15:21:40.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "RectanglePage.xaml",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\RectanglePage.xaml",
+              "RelativeDocumentMoniker": "Geometrie\\RectanglePage.xaml",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\RectanglePage.xaml",
+              "RelativeToolTip": "Geometrie\\RectanglePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-25T06:41:30.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CerclePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CerclePage.xaml.cs",
+              "RelativeDocumentMoniker": "Geometrie\\CerclePage.xaml.cs",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\CerclePage.xaml.cs",
+              "RelativeToolTip": "Geometrie\\CerclePage.xaml.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAIwFMAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T08:00:47.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RectanglePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\RectanglePage.xaml.cs",
+              "RelativeDocumentMoniker": "Geometrie\\RectanglePage.xaml.cs",
+              "ToolTip": "C:\\Users\\rborde1\\Documents\\Geometrie\\Geometrie\\RectanglePage.xaml.cs",
+              "RelativeToolTip": "Geometrie\\RectanglePage.xaml.cs",
+              "ViewState": "AgIAAIgAAAAAAAAAAAAYwJAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-25T06:41:35.888Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

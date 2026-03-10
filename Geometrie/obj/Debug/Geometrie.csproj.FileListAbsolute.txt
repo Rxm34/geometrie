@@ -1,0 +1,201 @@
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.AssemblyReference.cache
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\MainWindow.g.cs
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\App.g.cs
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\Geometrie_MarkupCompile.cache
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\MainWindow.baml
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\Geometrie.g.resources
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\Geometrie.Properties.Resources.resources
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.GenerateResource.cache
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.CoreCompileInputs.cache
+P:\Documents\programmation c#\Geometrie\Geometrie\bin\Debug\Geometrie.exe.config
+P:\Documents\programmation c#\Geometrie\Geometrie\bin\Debug\Geometrie.exe
+P:\Documents\programmation c#\Geometrie\Geometrie\bin\Debug\Geometrie.pdb
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\Geometrie.exe
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\Geometrie.pdb
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\CarrePage.g.cs
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\CarrePage.baml
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.AssemblyReference.cache
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\CarrePage.baml
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\MainWindow.baml
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\CarrePage.g.cs
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\MainWindow.g.cs
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\App.g.cs
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\Geometrie_MarkupCompile.cache
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\Geometrie.g.resources
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\Geometrie.Properties.Resources.resources
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.GenerateResource.cache
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.CoreCompileInputs.cache
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\Geometrie.exe
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\Geometrie.pdb
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\bin\Debug\Geometrie.exe.config
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\bin\Debug\Geometrie.exe
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\bin\Debug\Geometrie.pdb
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\RectanglePage.baml
+C:\Users\remyb\OneDrive\Desktop\Geometrie\Geometrie\obj\Debug\RectanglePage.g.cs
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\bin\Debug\Geometrie.exe.config
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\bin\Debug\Geometrie.exe
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\bin\Debug\Geometrie.pdb
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.AssemblyReference.cache
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\CarrePage.baml
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\MainWindow.baml
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\RectanglePage.baml
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\CarrePage.g.cs
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\MainWindow.g.cs
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\RectanglePage.g.cs
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\App.g.cs
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\Geometrie_MarkupCompile.cache
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.g.resources
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.Properties.Resources.resources
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.GenerateResource.cache
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.CoreCompileInputs.cache
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.exe
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.pdb
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\TrianglePage.baml
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\TrianglePage.g.cs
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\CerclePage.baml
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\CerclePage.g.cs
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\AccueilPage.baml
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\AccueilPage.g.cs
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\CarreExamPage.baml
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\CercleExamPage.baml
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\RectangleExamPage.baml
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\TriangleExamPage.baml
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\CarreExamPage.g.cs
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\CercleExamPage.g.cs
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\RectangleExamPage.g.cs
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\TriangleExamPage.g.cs
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\ResultatPage.baml
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\ResultatPage.g.cs
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\RecapitulatifPage.baml
+C:\Users\remyb\OneDrive\Documents\Geometrie\Geometrie\obj\Debug\RecapitulatifPage.g.cs
+E:\Geometrie\Geometrie\bin\Debug\Geometrie.exe.config
+E:\Geometrie\Geometrie\bin\Debug\Geometrie.exe
+E:\Geometrie\Geometrie\bin\Debug\Geometrie.pdb
+E:\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.AssemblyReference.cache
+E:\Geometrie\Geometrie\obj\Debug\AccueilPage.baml
+E:\Geometrie\Geometrie\obj\Debug\CarreExamPage.baml
+E:\Geometrie\Geometrie\obj\Debug\CarrePage.baml
+E:\Geometrie\Geometrie\obj\Debug\CercleExamPage.baml
+E:\Geometrie\Geometrie\obj\Debug\CerclePage.baml
+E:\Geometrie\Geometrie\obj\Debug\CheminPage.baml
+E:\Geometrie\Geometrie\obj\Debug\MainWindow.baml
+E:\Geometrie\Geometrie\obj\Debug\RecapitulatifPage.baml
+E:\Geometrie\Geometrie\obj\Debug\RectangleExamPage.baml
+E:\Geometrie\Geometrie\obj\Debug\RectanglePage.baml
+E:\Geometrie\Geometrie\obj\Debug\ResultatPage.baml
+E:\Geometrie\Geometrie\obj\Debug\TriangleExamPage.baml
+E:\Geometrie\Geometrie\obj\Debug\TrianglePage.baml
+E:\Geometrie\Geometrie\obj\Debug\AccueilPage.g.cs
+E:\Geometrie\Geometrie\obj\Debug\CarreExamPage.g.cs
+E:\Geometrie\Geometrie\obj\Debug\CarrePage.g.cs
+E:\Geometrie\Geometrie\obj\Debug\CercleExamPage.g.cs
+E:\Geometrie\Geometrie\obj\Debug\CerclePage.g.cs
+E:\Geometrie\Geometrie\obj\Debug\CheminPage.g.cs
+E:\Geometrie\Geometrie\obj\Debug\MainWindow.g.cs
+E:\Geometrie\Geometrie\obj\Debug\RecapitulatifPage.g.cs
+E:\Geometrie\Geometrie\obj\Debug\RectangleExamPage.g.cs
+E:\Geometrie\Geometrie\obj\Debug\RectanglePage.g.cs
+E:\Geometrie\Geometrie\obj\Debug\ResultatPage.g.cs
+E:\Geometrie\Geometrie\obj\Debug\TriangleExamPage.g.cs
+E:\Geometrie\Geometrie\obj\Debug\TrianglePage.g.cs
+E:\Geometrie\Geometrie\obj\Debug\App.g.cs
+E:\Geometrie\Geometrie\obj\Debug\Geometrie_MarkupCompile.cache
+E:\Geometrie\Geometrie\obj\Debug\Geometrie.g.resources
+E:\Geometrie\Geometrie\obj\Debug\Geometrie.Properties.Resources.resources
+E:\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.GenerateResource.cache
+E:\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.CoreCompileInputs.cache
+E:\Geometrie\Geometrie\obj\Debug\Geometrie.exe
+E:\Geometrie\Geometrie\obj\Debug\Geometrie.pdb
+D:\Geometrie\Geometrie\bin\Debug\Geometrie.exe.config
+D:\Geometrie\Geometrie\bin\Debug\Geometrie.exe
+D:\Geometrie\Geometrie\bin\Debug\Geometrie.pdb
+D:\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.AssemblyReference.cache
+D:\Geometrie\Geometrie\obj\Debug\AccueilPage.baml
+D:\Geometrie\Geometrie\obj\Debug\CarreExamPage.baml
+D:\Geometrie\Geometrie\obj\Debug\CarrePage.baml
+D:\Geometrie\Geometrie\obj\Debug\CercleExamPage.baml
+D:\Geometrie\Geometrie\obj\Debug\CerclePage.baml
+D:\Geometrie\Geometrie\obj\Debug\MainWindow.baml
+D:\Geometrie\Geometrie\obj\Debug\RecapitulatifPage.baml
+D:\Geometrie\Geometrie\obj\Debug\RectangleExamPage.baml
+D:\Geometrie\Geometrie\obj\Debug\RectanglePage.baml
+D:\Geometrie\Geometrie\obj\Debug\ResultatPage.baml
+D:\Geometrie\Geometrie\obj\Debug\TriangleExamPage.baml
+D:\Geometrie\Geometrie\obj\Debug\TrianglePage.baml
+D:\Geometrie\Geometrie\obj\Debug\AccueilPage.g.cs
+D:\Geometrie\Geometrie\obj\Debug\CarreExamPage.g.cs
+D:\Geometrie\Geometrie\obj\Debug\CarrePage.g.cs
+D:\Geometrie\Geometrie\obj\Debug\CercleExamPage.g.cs
+D:\Geometrie\Geometrie\obj\Debug\CerclePage.g.cs
+D:\Geometrie\Geometrie\obj\Debug\MainWindow.g.cs
+D:\Geometrie\Geometrie\obj\Debug\RecapitulatifPage.g.cs
+D:\Geometrie\Geometrie\obj\Debug\RectangleExamPage.g.cs
+D:\Geometrie\Geometrie\obj\Debug\RectanglePage.g.cs
+D:\Geometrie\Geometrie\obj\Debug\ResultatPage.g.cs
+D:\Geometrie\Geometrie\obj\Debug\TriangleExamPage.g.cs
+D:\Geometrie\Geometrie\obj\Debug\TrianglePage.g.cs
+D:\Geometrie\Geometrie\obj\Debug\App.g.cs
+D:\Geometrie\Geometrie\obj\Debug\Geometrie_MarkupCompile.cache
+D:\Geometrie\Geometrie\obj\Debug\Geometrie.g.resources
+D:\Geometrie\Geometrie\obj\Debug\Geometrie.Properties.Resources.resources
+D:\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.GenerateResource.cache
+D:\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.CoreCompileInputs.cache
+D:\Geometrie\Geometrie\obj\Debug\Geometrie.exe
+D:\Geometrie\Geometrie\obj\Debug\Geometrie.pdb
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\AccueilPage.baml
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\CarreExamPage.baml
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\CercleExamPage.baml
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\CerclePage.baml
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\RecapitulatifPage.baml
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\RectangleExamPage.baml
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\RectanglePage.baml
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\ResultatPage.baml
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\TriangleExamPage.baml
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\TrianglePage.baml
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\AccueilPage.g.cs
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\CarreExamPage.g.cs
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\CercleExamPage.g.cs
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\CerclePage.g.cs
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\RecapitulatifPage.g.cs
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\RectangleExamPage.g.cs
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\RectanglePage.g.cs
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\ResultatPage.g.cs
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\TriangleExamPage.g.cs
+P:\Documents\programmation c#\Geometrie\Geometrie\obj\Debug\TrianglePage.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\bin\Debug\Geometrie.exe.config
+C:\Users\rborde1\Documents\Geometrie\Geometrie\bin\Debug\Geometrie.exe
+C:\Users\rborde1\Documents\Geometrie\Geometrie\bin\Debug\Geometrie.pdb
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.AssemblyReference.cache
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.exe.config
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\AccueilPage.baml
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\CarreExamPage.baml
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\CarrePage.baml
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\CercleExamPage.baml
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\CerclePage.baml
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\MainWindow.baml
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\RecapitulatifPage.baml
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\RectangleExamPage.baml
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\RectanglePage.baml
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\ResultatPage.baml
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\TriangleExamPage.baml
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\TrianglePage.baml
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\AccueilPage.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\CarreExamPage.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\CarrePage.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\CercleExamPage.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\CerclePage.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\MainWindow.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\RecapitulatifPage.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\RectangleExamPage.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\RectanglePage.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\ResultatPage.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\TriangleExamPage.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\TrianglePage.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\App.g.cs
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\Geometrie_MarkupCompile.cache
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.g.resources
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.Properties.Resources.resources
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.GenerateResource.cache
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.csproj.CoreCompileInputs.cache
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.exe
+C:\Users\rborde1\Documents\Geometrie\Geometrie\obj\Debug\Geometrie.pdb
